@@ -1,0 +1,3 @@
+This is a write operation
+Meow Meow
+This is an append operation
